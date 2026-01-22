@@ -1,0 +1,86 @@
+
+import { Product, Category } from './types';
+
+export const CATEGORIES: Category[] = [
+  { id: 'all', name: 'Все товары', icon: '🛍️' },
+  { id: 'electronics', name: 'Электроника', icon: '📱' },
+  { id: 'home', name: 'Дом и Сад', icon: '🏠' },
+  { id: 'fashion', name: 'Одежда', icon: '👕' },
+  { id: 'beauty', name: 'Красота', icon: '✨' },
+  { id: 'sport', name: 'Спорт', icon: '🏀' },
+];
+
+export const MOCK_PRODUCTS: Product[] = [
+  {
+    id: '1',
+    name: 'Беспроводные наушники Pro Max',
+    description: 'Премиальный звук с активным шумоподавлением и до 40 часов работы.',
+    price: 124900,
+    category: 'electronics',
+    image: 'https://picsum.photos/seed/headphones/600/600',
+    tags: ['аудио', 'bluetooth', 'новинка'],
+  },
+  {
+    id: '2',
+    name: 'Смарт-часы Active 2',
+    description: 'Стильный аксессуар для мониторинга здоровья и тренировок.',
+    price: 75500,
+    category: 'electronics',
+    image: 'https://picsum.photos/seed/watch/600/600',
+    tags: ['гаджеты', 'фитнес'],
+  },
+  {
+    id: '3',
+    name: 'Кофемашина Barista One',
+    description: 'Профессиональное приготовление кофе одним нажатием кнопки.',
+    price: 245000,
+    category: 'home',
+    image: 'https://picsum.photos/seed/coffee/600/600',
+    tags: ['кухня', 'кофе'],
+  },
+  {
+    id: '4',
+    name: 'Спортивный костюм Aero',
+    description: 'Дышащий материал, идеален для бега и интенсивных тренировок.',
+    price: 38800,
+    category: 'sport',
+    image: 'https://picsum.photos/seed/sport/600/600',
+    tags: ['одежда', 'бег'],
+  },
+  {
+    id: '5',
+    name: 'Набор органической косметики',
+    description: 'Полный уход за кожей на основе натуральных масел.',
+    price: 16200,
+    category: 'beauty',
+    image: 'https://picsum.photos/seed/beauty/600/600',
+    tags: ['уход', 'эко'],
+  },
+  {
+    id: '6',
+    name: 'Минималистичный рюкзак',
+    description: 'Водоотталкивающая ткань и отделение для ноутбука 15 дюймов.',
+    price: 24900,
+    category: 'fashion',
+    image: 'https://picsum.photos/seed/backpack/600/600',
+    tags: ['аксессуары', 'город'],
+  },
+  {
+    id: '7',
+    name: 'Робот-пылесос CleanBot X',
+    description: 'Умная навигация и влажная уборка для вашего дома.',
+    price: 149900,
+    category: 'home',
+    image: 'https://picsum.photos/seed/vacuum/600/600',
+    tags: ['умный дом', 'уборка'],
+  },
+  {
+    id: '8',
+    name: 'Клавиатура Mechanical RGB',
+    description: 'Механические переключатели для максимального комфорта в играх и работе.',
+    price: 47500,
+    category: 'electronics',
+    image: 'https://picsum.photos/seed/keyboard/600/600',
+    tags: ['гейминг', 'периферия'],
+  },
+];
